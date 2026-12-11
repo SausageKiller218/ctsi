@@ -1,1 +1,1 @@
-веса модели хранятся здесь [https://files.cocknballs.ru/share/-P6GJk3n]. распаковать рядом с файлом юпитера
+веса модели хранятся [здесь](https://files.cocknballs.ru/api/public/dl/-P6GJk3n?inline=true). распаковать рядом с файлом юпитера
